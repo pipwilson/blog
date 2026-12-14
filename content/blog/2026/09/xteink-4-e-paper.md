@@ -5,7 +5,7 @@ draft = true
 slug = "xteink-4-e-paper"
 
 [taxonomies]
-tags = ["Eink kindle"]
+tags = ["Eink", "kindle"]
 +++
 
 After reading all the great reviews I finally bought myself an XTEink 4. This is a small e-paper device with a 4.3" screen (an iPhone 17 has a x" screen) and flashable firmware, meaning it can be an office pass, or a an e-reader, or a TRMNL device (https://help.trmnl.com/en/articles/13563787-connect-your-xteink-x4-to-trmnl)
